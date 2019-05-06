@@ -78,10 +78,6 @@ http {
     server 54.238.200.140:5000;
   }
 
-  upstream icon_app {
-    server 127.0.0.1:5000;
-  }
-
   server {
     listen 80 default_server;
     listen [::]:80 default_server;
@@ -93,9 +89,31 @@ http {
     root /home/isucon/isubata/webapp/public;
 
     location /favicon.ico { }
-    location /fonts/ { }
-    location /js/ { }
-    location /css/ { }
+    location /fonts/ {
+      expires   max;
+      add_header Pragma public;
+      add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+      etag off;
+    }
+    location /js/ {
+      expires   max;
+      add_header Pragma public;
+      add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+      etag off;
+    }
+    location /css/ {
+      expires   max;
+      add_header Pragma public;
+      add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+      etag off;
+    }
+    ## images or img or icons?
+    location /images/ {
+      expires   max;
+      add_header Pragma public;
+      add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+      etag off;
+    }
 
     location / {
       try_files $uri @app;
@@ -105,14 +123,9 @@ http {
       proxy_set_header Host $host;
       proxy_set_header X-Real-IP $remote_addr;
       proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_http_version 1.1;
+      proxy_set_header Connection "";
       proxy_pass http://app;
-    }
-
-    location @icon_app {
-      proxy_set_header Host $host;
-      proxy_set_header X-Real-IP $remote_addr;	 
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_pass http://icon_app;
     }
   }
 }
