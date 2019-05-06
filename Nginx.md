@@ -109,6 +109,7 @@ http {
     }
     ## images or img or icons?
     location /images/ {
+      try_files $uri @app;
       expires   max;
       add_header Pragma public;
       add_header Cache-Control "public, must-revalidate, proxy-revalidate";
