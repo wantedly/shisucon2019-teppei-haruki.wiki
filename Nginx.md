@@ -41,6 +41,7 @@ http {
     application/xml
     application/xml+rss;
   gzip_proxied any;
+  gzip_disable "msie6";
   gzip_min_length 1024;
   ## SET gzip_comp_level 1, when bottlenecked nginx CPU
   gzip_comp_level 6;
