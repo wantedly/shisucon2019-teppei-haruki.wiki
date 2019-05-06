@@ -1,3 +1,4 @@
+各サーバのホームディレクトリに置いといてこのshellを動かすだけで最新版がdeployされるようにする
 ```
 git checkout master
 git pull
