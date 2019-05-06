@@ -1,44 +1,3 @@
-### 静的ファイルを304で返したい
-
-```nginx
-location /css/ { 
-  ...
-  expires   max;
-  add_header Pragma public;
-  add_header Cache-Control "public, must-revalidate, proxy-revalidate";
-  etag off;
-}
-
-location /icons/ {
-  try_files $uri @icon_app;
-  expires   max;
-  add_header Pragma public;
-  add_header Cache-Control "public, must-revalidate, proxy-revalidate";
-  etag off;
-}
-```
-
-### 事前にgzipしたファイルを配信したい
-
-```nginx
-location /css/ { 
-  ...
-  gunzip on;
-  gzip_static always;
-}
-```
-
-### HTTP methodで処理を分岐させたい
-
-```nginx
-location /profile {
-  if ($request_method ~ ^(POST)$ ) {
-    proxy_pass http://icon_app;
-  }
-
-  try_files $uri @app;
-}
-```
 
 ### 秘伝のタレ
 
@@ -126,10 +85,11 @@ http {
   server {
     listen 80 default_server;
     listen [::]:80 default_server;
-    server_name isubata.example.com;
+    server_name isucon.example.com;
 
     client_max_body_size 20M;
 
+    ## Please change root dir
     root /home/isucon/isubata/webapp/public;
 
     location /favicon.ico { }
@@ -141,12 +101,12 @@ http {
       try_files $uri @app;
     }
 
-  location @app {
-    proxy_set_header Host $host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_pass http://app;
-  }
+    location @app {
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_pass http://app;
+    }
 
     location @icon_app {
       proxy_set_header Host $host;
@@ -156,6 +116,46 @@ http {
     }
   }
 }
+```
 
+### 静的ファイルを304で返したい
 
+```nginx
+location /css/ { 
+  ...
+  expires   max;
+  add_header Pragma public;
+  add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+  etag off;
+}
+
+location /icons/ {
+  try_files $uri @icon_app;
+  expires   max;
+  add_header Pragma public;
+  add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+  etag off;
+}
+```
+
+### 事前にgzipしたファイルを配信したい
+
+```nginx
+location /css/ { 
+  ...
+  gunzip on;
+  gzip_static always;
+}
+```
+
+### HTTP methodで処理を分岐させたい
+
+```nginx
+location /profile {
+  if ($request_method ~ ^(POST)$ ) {
+    proxy_pass http://icon_app;
+  }
+
+  try_files $uri @app;
+}
 ```
