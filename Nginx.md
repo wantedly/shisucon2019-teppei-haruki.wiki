@@ -75,6 +75,7 @@ http {
   # ssl_dhparam /etc/ssl/certs/dhparam.pem;
 
   upstream app {
+    ## 5000 or 8000?
     server 127.0.0.1:5000;
   }
 
