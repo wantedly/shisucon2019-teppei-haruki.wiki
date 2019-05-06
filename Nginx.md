@@ -89,20 +89,7 @@ http {
     ## Please change root dir
     root /home/isucon/isubata/webapp/public;
 
-    location /favicon.ico { }
-    location /fonts/ {
-      expires   max;
-      add_header Pragma public;
-      add_header Cache-Control "public, must-revalidate, proxy-revalidate";
-      etag off;
-    }
-    location /js/ {
-      expires   max;
-      add_header Pragma public;
-      add_header Cache-Control "public, must-revalidate, proxy-revalidate";
-      etag off;
-    }
-    location /css/ {
+    location ~ \.(css|js|ico|eot|svg|ttf|woff|woff2)$ {
       expires   max;
       add_header Pragma public;
       add_header Cache-Control "public, must-revalidate, proxy-revalidate";
