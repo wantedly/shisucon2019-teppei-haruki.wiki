@@ -1,3 +1,10 @@
+### 操作コマンド
+
+```
+sudo systemctl status nginx.service
+sudo systemctl reload nginx.service
+sudo systemctl restart nginx.service
+```
 
 ### 秘伝のタレ
 
