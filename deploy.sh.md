@@ -1,4 +1,4 @@
-```sh
+```shell
 git checkout master
 git pull
 
