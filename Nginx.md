@@ -8,7 +8,7 @@ worker_rlimit_nofile 100000;
 pid /run/nginx.pid;
 
 events {
-  worker_connections 2048;
+  worker_connections 4096;
   multi_accept on;
   use epoll;
 }
