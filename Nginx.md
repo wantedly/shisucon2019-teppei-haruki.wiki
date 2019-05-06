@@ -74,8 +74,7 @@ http {
   # ssl_dhparam /etc/ssl/certs/dhparam.pem;
 
   upstream app {
-    server 52.198.166.230:5000;
-    server 54.238.200.140:5000;
+    server 127.0.0.1:5000;
   }
 
   server {
@@ -171,5 +170,15 @@ location /profile {
   }
 
   try_files $uri @app;
+}
+```
+
+### アプリケーションをロードバランシングしたい
+
+```nginx
+upstream app {
+  server 127.0.0.1:5000;
+  server 52.198.166.230:5000;
+  server 54.238.200.140:5000;
 }
 ```
