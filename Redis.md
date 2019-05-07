@@ -26,7 +26,7 @@ ISUBATA_DB_USER=isucon
 ISUBATA_DB_PASSWORD=isucon
 ```
 - nginxのシンボリックリンクを設定する(`nginx.conf`をgit管理するためにディレクトリを移動しているため)
-  - サーバ1で環境作成する(新谷さん担当？)
+  - サーバ1で`nginx`まわりの環境を作成する(新谷さん担当？)
   - git checkoutして環境をいれる
   - `/etc/nginx/nginx.conf`と`/etc/nginx/sites-avaliable/nginx.conf`を削除する.
   - `sudo ln -s ~/nginx/nginx.conf /etc/nginx/nginx.conf`, `sudo ln -s ~/nginx/sites-available/nginx.conf /etc/nginx/sites-avaliable/nginx.conf`を実行し, シンボリックリンクを作成する.
