@@ -1,6 +1,9 @@
 ### 秘伝のタレ
 
 これ正直よくわかってないのでコピペする。
+
+`sudo /sbin/sysctl -p`で適用とのこと。
+
 ```
 $ cat /etc/sysctl.conf
 net.ipv4.tcp_max_tw_buckets = 2000000
