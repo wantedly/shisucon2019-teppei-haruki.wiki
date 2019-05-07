@@ -24,7 +24,7 @@ okuyama: 🐸
 - phase2: コスパの良い作業を行う
   - 🐥 秘伝のタレ流し込み
   - 画像があれば画像の切り出し
-  - 🐥 indexを貼っていく
+  - 🐥 indexを貼っていく `CREATE INDEX part_of_name ON customer (name(10));`
   - 🐸 redisのsetup
 
 13:00-15:00
