@@ -27,7 +27,7 @@ LimitNOFILE=65535
 # グローバルバッファ InnoDB編
 innodb_additional_mem_pool_size = 20M
 innodb_buffer_pool_size = 4G
-innodb_log_file_size = 2G
+innodb_log_file_size = 32M
 innodb_log_buffer_size = 64MB
  
 # グローバルバッファ MyISAM編
