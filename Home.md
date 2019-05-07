@@ -6,14 +6,15 @@ Welcome to the shisucon2019-teppei-haruki wiki!
 
 ---
 shintani: 🐥
+okuyama: 🐸
 
 11:00-12:00 
 - phase1: setup
   - レギュレーションを読む(スコア計算, マシンスペック)
   - ipとベンチマーク実行方法確認
   - 🐥 nginx, mysqlも含めてgit管理
-  - o: DBスキーマ確認(table,column,indexをWBに書き出す. テーブル詳細とuser,passwordはissueに書く)
-  - o: プロファイラツールsetup
+  - 🐸 DBスキーマ確認(table,column,indexをWBに書き出す. テーブル詳細とuser,passwordはissueに書く)
+  - 🐸 プロファイラツールsetup
   - 🐥 kataribe, myprofilerを見ながらbenchを回して終了.
 
 12:00-12:30
@@ -32,7 +33,7 @@ shintani: 🐥
 
 15:00-16:00
 - phase4: 
-  - o: 複数台構成
+  - 🐸 複数台構成
 
 16:00-17:00
 - phase5:
