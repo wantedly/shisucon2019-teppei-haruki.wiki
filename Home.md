@@ -24,8 +24,10 @@ Welcome to the shisucon2019-teppei-haruki wiki!
 13:00-15:00
 - phase3: ひたすら頑張る！
   - s: N+1などのボトルネックを潰す
-15:00-17:00
+15:00-16:00
 - phase4: 
   - o: 複数台構成
-  
+16:00-17:00
+- phase5:
+  - 再起動チェック
   
