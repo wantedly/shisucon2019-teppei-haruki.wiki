@@ -13,6 +13,10 @@ okuyama: 🐸
   - 🐥🐸 レギュレーションを読む(スコア計算, マシンスペック)
   - 🐥🐸 ipとベンチマーク実行方法確認
   - 🐥 nginx, mysqlも含めてgit管理
+    - `mkdir ~/scripts`
+    - `cd ~/scripts`
+    - `curl https://raw.githubusercontent.com/agatan/isucon7-qualify/master/scripts/link_etc.sh > link_etc.sh`
+    - `./link_etc.sh`
   - 🐸 DBスキーマ確認(table,column,indexをWBに書き出す. テーブル詳細とuser,passwordはissueに書く)
   - 🐸 プロファイラツールsetup
   - 🐥 kataribe, myprofilerを見ながらbenchを回して終了.
