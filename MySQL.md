@@ -20,9 +20,33 @@ max_connectionsは設定しただけでは効かない可能性がある。
 LimitNOFILE=65535
 ```
 
-
-
 ### 秘伝のタレ
 
 ```
+[mysqld]
+# グローバルバッファ InnoDB編
+innodb_additional_mem_pool_size = 20M
+innodb_buffer_pool_size = 4G
+innodb_log_buffer_size = 64MB
+ 
+# グローバルバッファ MyISAM編
+key_buffer_size = 256M
+ 
+# スレッドバッファ
+join_buffer_size = 256K
+max_allowed_packet = 8M
+read_buffer_size = 256K
+read_rnd_buffer_size = 2M
+sort_buffer_size = 4M
+ 
+# クエリキャッシュ
+query_cache_limit = 16M
+query_cache_size = 512M #グローバルバッファ
+query_cache_type = 1
+ 
+# その他
+max_connections = 300
+thread_cache_size = 100
+max_heap_table_size = 16M
+tmp_table_size = 16M #スレッドバッファ
 ```
