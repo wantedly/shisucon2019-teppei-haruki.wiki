@@ -5,14 +5,27 @@ Welcome to the shisucon2019-teppei-haruki wiki!
 
 
 
-11-12: 
-- phase1
+11:00-12:00 
+- phase1: setup
   - レギュレーションを読む(スコア計算, マシンスペック)
   - ipとベンチマーク実行方法確認
   - s: nginx, mysqlも含めてgit管理
   - o: DBスキーマ確認(table,column,indexをWBに書き出す. テーブル詳細とuser,passwordはissueに書く)
   - o: プロファイラツールsetup
-  - kataribe, myprofilerを見ながらbenchを回して終了.
-終わり次第(30minutes)
-- phase2
-  - ご飯&作戦会議
+  - s: kataribe, myprofilerを見ながらbenchを回して終了.
+12:00-12:30
+- phase1.5(30分程度):ご飯&作戦会議
+12:30-13:00
+- phase2: コスパの良い作業を行う
+  - s: 秘伝のタレ流し込み
+  - 画像があれば画像の切り出し
+  - s: indexを貼っていく
+  - o: redisのsetup
+13:00-15:00
+- phase3: ひたすら頑張る！
+  - s: N+1などのボトルネックを潰す
+15:00-17:00
+- phase4: 
+  - o: 複数台構成
+  
+  
