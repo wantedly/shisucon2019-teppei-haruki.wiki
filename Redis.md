@@ -1,3 +1,4 @@
+## setup
 1. Gemfileにredisとhiredisを追加する
 1. remote serverで sudo systemctl status xxx.ruby.service でsystemdの設定ファイルを見つける
 1. bundle execとか書いてあるところがあるのでそのコマンドでbundle installする
@@ -13,3 +14,9 @@ end
 ```
 
 https://github.com/euglena1215/isucon7q-20190427/pull/14/files
+
+## 複数台構成の流れ
+- 1台目での動作を確認後, 2・3台目にgit checkout
+- bundleのpathを確認して`bundle install --path vendor/bundle`
+
+
