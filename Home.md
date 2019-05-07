@@ -10,22 +10,22 @@ okuyama: 🐸
 
 11:00-12:00 
 - phase1: setup
-  - レギュレーションを読む(スコア計算, マシンスペック)
-  - ipとベンチマーク実行方法確認
+  - 🐥🐸 レギュレーションを読む(スコア計算, マシンスペック)
+  - 🐥🐸 ipとベンチマーク実行方法確認
   - 🐥 nginx, mysqlも含めてgit管理
   - 🐸 DBスキーマ確認(table,column,indexをWBに書き出す. テーブル詳細とuser,passwordはissueに書く)
   - 🐸 プロファイラツールsetup
   - 🐥 kataribe, myprofilerを見ながらbenchを回して終了.
 
 12:00-12:30
-- phase1.5(30分程度):ご飯&作戦会議
+- phase1.5(30分程度): 🐥🐸ご飯&作戦会議
 
 12:30-13:00
 - phase2: コスパの良い作業を行う
   - 🐥 秘伝のタレ流し込み
   - 画像があれば画像の切り出し
   - 🐥 indexを貼っていく
-  - o: redisのsetup
+  - 🐸 redisのsetup
 
 13:00-15:00
 - phase3: ひたすら頑張る！
