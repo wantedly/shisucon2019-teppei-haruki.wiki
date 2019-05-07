@@ -46,6 +46,7 @@ query_cache_type = 1
  
 # その他
 max_connections = 300
+# thread_cache_size = max_connections / 3
 thread_cache_size = 100
 max_heap_table_size = 16M
 tmp_table_size = 16M #スレッドバッファ
