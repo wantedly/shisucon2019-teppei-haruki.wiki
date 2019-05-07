@@ -18,5 +18,13 @@ https://github.com/euglena1215/isucon7q-20190427/pull/14/files
 ## 複数台構成の流れ
 - 1台目での動作を確認後, 2・3台目にgit checkout
 - bundleのpathを確認して`bundle install --path vendor/bundle`
+- DBの参照先を変更する(.gitignoreされてるのでサーバごとに手作業で変更)
+`env.sh`
+```
+ISUBATA_DB_HOST=<サーバ1>
+ISUBATA_DB_USER=isucon
+ISUBATA_DB_PASSWORD=isucon
+```
+- 
 
 
