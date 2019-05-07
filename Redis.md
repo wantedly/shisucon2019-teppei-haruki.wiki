@@ -12,7 +12,7 @@ class RedisClient
   end
 end
 ```
-
+https://github.com/euglena1215/isucon6-q/issues/14#issuecomment-489386659
 https://github.com/euglena1215/isucon7q-20190427/pull/14/files
 
 ## 複数台構成の流れ
