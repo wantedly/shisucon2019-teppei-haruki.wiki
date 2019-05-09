@@ -33,6 +33,7 @@ okuyama: 🐸
     - `cd ~/scripts`
     - `curl https://raw.githubusercontent.com/agatan/isucon7-qualify/master/scripts/link_etc.sh > link_etc.sh`
     - `./link_etc.sh`
+    - [deploy.sh](https://github.com/euglena1215/shisucon2019-teppei-haruki/wiki/deploy.sh)もこのタイミングで置いてしまう
   - 🐸 DBスキーマ確認(table,column,indexをWBに書き出す. テーブル詳細とuser,passwordはissueに書く)
   - 🐸 プロファイラツールsetup
   - 🐥 kataribe, myprofilerを見ながらbenchを回して終了.
