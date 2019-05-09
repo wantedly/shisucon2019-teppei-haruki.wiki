@@ -10,6 +10,9 @@ Welcome to the shisucon2019-teppei-haruki wiki!
 
 `free -m`でサーバのメモリサイズ
 
+- kataribeを実行する
+
+sudo cat /var/log/nginx/access.log | ~/kataribe -f ~/kataribe.toml > ~/kataribe-`date "+%H%M%S"`.log
 
 ---
 shintani: 🐥
