@@ -12,7 +12,13 @@ Welcome to the shisucon2019-teppei-haruki wiki!
 
 - kataribeを実行する
 
+```
+# access_logを空にする
+sudo cp /dev/null /var/log/nginx/access.log
+
+# kataribeで整形して出力、timestampをつけてファイルとして保存
 sudo cat /var/log/nginx/access.log | ~/kataribe -f ~/kataribe.toml > ~/kataribe-`date "+%H%M%S"`.log
+```
 
 ---
 shintani: 🐥
