@@ -6,7 +6,8 @@ Welcome to the shisucon2019-teppei-haruki wiki!
 
 - マシンスペック
 
-
+`grep processor /proc/cpuinfo | wc -l`でCPU数
+`free -m`でサーバのメモリサイズ
 
 
 ---
