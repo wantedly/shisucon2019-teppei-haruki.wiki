@@ -58,6 +58,7 @@ okuyama: 🐸
 16:00-17:00
 - phase5:
   - 再起動チェック
+  - nginxのログをOFFにする
 
 17:30-
 - Demoday参加
