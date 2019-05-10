@@ -24,6 +24,7 @@ https://gist.github.com/south37/c135963a25320303892e062cb388843b
 ->2
 
 `free -m`でサーバのメモリサイズ
+
 ->
               total        used        free      shared  buff/cache   available
 
