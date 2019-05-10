@@ -21,8 +21,15 @@ https://gist.github.com/south37/c135963a25320303892e062cb388843b
 - マシンスペック
 
 `grep processor /proc/cpuinfo | wc -l`でCPU数
+->2
 
 `free -m`でサーバのメモリサイズ
+->
+              total        used        free      shared  buff/cache   available
+
+Mem:           3600         604        2568          24         427        2806
+
+Swap:             0           0           0
 
 - kataribeを実行する
 
