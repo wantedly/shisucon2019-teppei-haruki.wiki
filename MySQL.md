@@ -21,6 +21,7 @@ LimitNOFILE=65535
 ```
 
 https://tmtms.hatenablog.com/entry/2017/10/12/mysql-max-connections
+
 さらにsystemdのユーザーをrootにしないと反映されないことがあった。原因はよくわかってない
 
 ### 秘伝のタレ
