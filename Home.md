@@ -20,6 +20,8 @@ sudo cp /dev/null /var/log/nginx/access.log
 sudo cat /var/log/nginx/access.log | ~/kataribe -f ~/kataribe.toml > ~/kataribe-`date "+%H%M%S"`.log
 ```
 
+
+- Database Table: https://github.com/euglena1215/shisucon2019-teppei-haruki/issues/4
 ---
 shintani: 🐥
 okuyama: 🐸
