@@ -4,6 +4,8 @@ Welcome to the shisucon2019-teppei-haruki wiki!
 
 - レギュレーション
 
+https://gist.github.com/south37/c135963a25320303892e062cb388843b
+
 スコア: `成功レスポンス数(GET) x 1 + 成功レスポンス数(POST) x 2 - (サーバエラー(error)レスポンス数 x 10 + リクエスト失敗(exception)数 x 20 + 遅延POSTレスポンス数 x 100)`
 - マシンスペック
 
