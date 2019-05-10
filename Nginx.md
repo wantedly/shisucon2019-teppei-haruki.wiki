@@ -103,13 +103,13 @@ http {
       etag off;
     }
     ## images or img or icons?
-    location /images/ {
-      try_files $uri @app;
-      expires   max;
-      add_header Pragma public;
-      add_header Cache-Control "public, must-revalidate, proxy-revalidate";
-      etag off;
-    }
+    # location /images/ {
+    #   try_files $uri @app;
+    #   expires   max;
+    #   add_header Pragma public;
+    #   add_header Cache-Control "public, must-revalidate, proxy-revalidate";
+    #   etag off;
+    # }
 
     location / {
       try_files $uri @app;
