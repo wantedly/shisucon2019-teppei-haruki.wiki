@@ -1,4 +1,5 @@
 - [ ] xxxの部分を変更
+
 各サーバのホームディレクトリに置いといてこのshellを動かすだけで最新版がdeployされるようにする
 ```
 git checkout master
