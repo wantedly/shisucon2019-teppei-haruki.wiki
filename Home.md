@@ -1,7 +1,17 @@
 Welcome to the shisucon2019-teppei-haruki wiki!
 
 - 当日のipアドレス
+private ip	public ip	host (bench あるのはベンチ動かす host)
 
+`172.31.17.238`	`54.64.109.120`	private-isucon-a-bench
+
+`172.31.22.113`	`13.114.9.110`	private-isucon-a-1
+
+`172.31.22.115`	`13.114.212.209` private-isucon-a-2
+
+`172.31.21.245`	`18.182.41.4`	private-isucon-a-3
+
+$
 - レギュレーション
 
 https://gist.github.com/south37/c135963a25320303892e062cb388843b
