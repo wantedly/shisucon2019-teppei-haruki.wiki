@@ -44,6 +44,9 @@ sudo cat /var/log/nginx/access.log | ~/kataribe -f ~/kataribe.toml > ~/kataribe-
 
 - [Database Table](https://github.com/euglena1215/shisucon2019-teppei-haruki/issues/4)
 ---
+
+## 時間配分
+
 shintani: 🐥
 okuyama: 🐸
 
