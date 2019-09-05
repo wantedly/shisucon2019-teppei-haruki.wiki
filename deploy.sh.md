@@ -2,8 +2,7 @@
 
 各サーバのホームディレクトリに置いといてこのshellを動かすだけで最新版がdeployされるようにする
 ```
-git checkout master
-git pull
+#/bin/bash
 
 sudo systemctl reload nginx.service
 sudo systemctl restart nginx.service
